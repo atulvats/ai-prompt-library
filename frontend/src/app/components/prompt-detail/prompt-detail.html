@@ -1,0 +1,28 @@
+<div class="container mt-4">
+
+  <div class="card shadow p-4" *ngIf="prompt; else loadingBlock">
+
+    <h2>{{ prompt.title }}</h2>
+
+    <p class="mt-3">
+      {{ prompt.content }}
+    </p>
+
+    <p>
+      Complexity:
+      <span class="badge bg-primary">
+        {{ prompt.complexity }}
+      </span>
+    </p>
+
+    <p>
+      Views: {{ prompt.view_count }}
+    </p>
+
+  </div>
+
+  <ng-template #loadingBlock>
+    <h2>Loading...</h2>
+  </ng-template>
+
+</div>

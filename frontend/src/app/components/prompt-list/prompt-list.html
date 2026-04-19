@@ -1,0 +1,21 @@
+<h2 class="mb-4">All Prompts</h2>
+
+<div *ngFor="let prompt of prompts" class="card mb-3 shadow-sm">
+  <div class="card-body">
+    <h5>{{ prompt.title }}</h5>
+
+    <p>
+      Complexity:
+      <span class="badge bg-primary">
+        {{ prompt.complexity }}
+      </span>
+    </p>
+
+    <a
+      [routerLink]="['/prompts', prompt.id]"
+      class="btn btn-dark btn-sm"
+    >
+      View Details
+    </a>
+  </div>
+</div>
