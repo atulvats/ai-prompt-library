@@ -41,7 +41,7 @@ import { Prompt } from '../models/prompt';
 export class PromptService {
 
   private http = inject(HttpClient);
-  private apiUrl = 'http://127.0.0.1:8000/prompts/';
+  private apiUrl = 'https://ai-prompt-backend-tqvt.onrender.com/prompts/';
 
   getPrompts() {
     return this.http.get<Prompt[]>(this.apiUrl);

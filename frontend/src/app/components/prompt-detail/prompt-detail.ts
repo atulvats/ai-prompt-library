@@ -21,7 +21,7 @@ export class PromptDetailComponent {
   ngOnInit(): void {
     const id = this.route.snapshot.paramMap.get('id');
 
-    this.http.get<any>(`http://127.0.0.1:8000/prompts/${id}/`)
+    this.http.get<any>(`https://ai-prompt-backend-tqvt.onrender.com/prompts/${id}/`)
       .subscribe((res) => {
         console.log(res);
         this.prompt = res;
